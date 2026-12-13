@@ -6,6 +6,8 @@
 
 [Three.js](https://threejs.org/) 0.180.0 采用 MIT 许可，包含随库提供的 HDRLoader 和 Reflector。完整许可见项目内的 THREE-LICENSE.txt 及成品 HTML 源码。
 
+[cannon-es](https://github.com/pmndrs/cannon-es) 0.20.0 用于刚体运动与碰撞。完整许可见项目内的 CANNON-LICENSE.txt 及成品 HTML 源码。
+
 ## 贴图与天空
 
 下列素材由 [Poly Haven](https://polyhaven.com/license) 以 CC0 提供。文件已放在 assets 目录，不需要在运行时访问网站。
