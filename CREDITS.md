@@ -2,6 +2,17 @@
 
 城堡、室内陈设、群山和植被由项目内的几何程序生成。鹿首纹章、彩窗、织物与地图由本项目的 Canvas 和 SVG 代码绘制。地图中的缩略图取自本场景。环境声使用 Web Audio 合成。
 
+## 作品展室
+
+四件展品均取自胡方耀的项目，展览随附静态图片，原作可从每件作品的介绍打开。
+
+- [烬海](https://github.com/2292576833/ember-tide) 提供日蚀与极光两张游戏画面。
+- [FE Monster](https://github.com/2292576833/FE-Monster) 提供声波、克拉尼图案、雨滴玻璃三种视觉预设封面。
+- [临沂市技师学院新校区漫游](https://github.com/2292576833/linyi-campus-tour) 的画面取自个人三维场景，校园为非官方示意。
+- [贪吃蛇](https://github.com/2292576833/snake-club-black-yellow) 的图片由游戏页面截取。
+
+三册书稿采用第一人称。书封、木制阅读台、画框和鹿首圆窗均由场景代码生成。
+
 ## 渲染引擎
 
 [Three.js](https://threejs.org/) 0.180.0 采用 MIT 许可，包含随库提供的 HDRLoader 和 Reflector。完整许可见项目内的 THREE-LICENSE.txt 及成品 HTML 源码。
