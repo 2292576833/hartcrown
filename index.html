@@ -3106,6 +3106,36 @@ dialog::backdrop {
 }
 
 /* Shared brass binding around the catalogue, work prints and portable reader. */
+/* Reserve a lane beside the map for the longest physical book title. */
+@media (max-width: 420px) and (orientation: portrait) {
+  .touch.inGallery #place {
+    gap: 7px;
+  }
+  .touch.inGallery #where {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+  .touch.inGallery #whereEn {
+    font-size: 8px;
+    letter-spacing: 0.1em;
+  }
+  .touch.inGallery #showExhibit {
+    max-width: calc(100vw - 2 * var(--mx) - 123px);
+    font-size: 13px;
+    gap: 5px;
+    padding: 0 8px;
+    white-space: normal;
+    line-height: 1.4;
+  }
+  .touch.inGallery #showExhibit > svg {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 342px) and (orientation: portrait) {
+  .touch.inGallery #showExhibit {
+    font-size: 12px;
+  }
+}
 #exhibit {
   --ink: #342519;
   --red: #802f25;
