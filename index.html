@@ -4529,7 +4529,7 @@ dialog::backdrop {
 #musicRoom #sleeves button:hover {
   background: #eed09f12;
 }
-#musicRoom #sleeves [aria-pressed='true'] {
+#musicRoom #sleeves button[aria-pressed='true'] {
   color: #ffe298;
   background: #deac5526;
 }
@@ -5260,18 +5260,18 @@ dialog::backdrop {
   background: #241e19;
   white-space: nowrap;
 }
-#lab button:not(:disabled):hover {
+#lab button:where(:not(:disabled)):hover {
   background: #493522;
 }
 #lab button.main,
-#lab [aria-pressed='true'] {
+#lab button[aria-pressed='true'] {
   color: #302114;
   border-color: #f5d386;
   background: linear-gradient(120deg, #f9d99d, #e7be75);
   box-shadow: inset 0 0 0 3px #804e2033;
 }
 #lab button.main:hover,
-#lab [aria-pressed='true']:hover {
+#lab button[aria-pressed='true']:hover {
   background: #ffe6b4;
 }
 #lab #display button {
